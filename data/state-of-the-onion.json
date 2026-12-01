@@ -2,22 +2,22 @@
     "source": "https://umbrixa.com",
     "report_url": "https://umbrixa.com/state-of-the-onion",
     "license": "CC-BY-4.0",
-    "generated_at": "2026-11-30T06:20:02+00:00",
+    "generated_at": "2026-12-01T06:20:01+00:00",
     "verified_active": 481,
     "listed_in_readme": 481,
     "with_clearnet_mirror": 224,
     "pct_with_clearnet": 47,
-    "online_at_last_check": 372,
-    "pct_online": 77,
+    "online_at_last_check": 361,
+    "pct_online": 75,
     "filtered_out_as_unsafe": 500,
     "by_category": {
         "privacy-security": {
             "label": "Privacy & Security",
-            "count": 236
+            "count": 238
         },
         "journalism": {
             "label": "Journalism & Whistleblowing",
-            "count": 41
+            "count": 43
         },
         "politics-rights": {
             "label": "Politics & Civil Rights",
@@ -25,11 +25,11 @@
         },
         "technology": {
             "label": "Technology",
-            "count": 106
+            "count": 100
         },
         "community-forums": {
             "label": "Community & Forums",
-            "count": 22
+            "count": 23
         },
         "academic-resources": {
             "label": "Academic Resources",
@@ -37,11 +37,11 @@
         },
         "anonymous-services": {
             "label": "Anonymous Services",
-            "count": 32
+            "count": 34
         },
         "media-culture": {
             "label": "Media & Culture",
-            "count": 38
+            "count": 37
         }
     }
 }
